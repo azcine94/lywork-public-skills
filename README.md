@@ -11,7 +11,6 @@ LYWork 随安装包提供、并可通过 GitHub Releases 持续更新的公共 S
 | `image-context-orchestrator` | 连续图片生成与编辑时的上下文编排 |
 | `imagegen` | 识别图片生成/编辑意图并调用 LYWork 图片工具 |
 | `quill-image-prompt-director-pro` | 专业图片提示词生成与修改 |
-| `lywork-video-director` | 视频创作与导演工作流 |
 | `image-multi-angle-prompter` | 多角度机位图片提示词 |
 
 `0.6.7` 移除 `chinese-thinking`，保留以上 7 个公共 Skill。内部 `lywork-canvas-director`

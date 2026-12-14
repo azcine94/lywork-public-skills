@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "package": "lywork-public-skills",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "skills": [
     {
       "name": "lywork-document-reader",
@@ -18,10 +18,6 @@
     {
       "name": "imagegen",
       "directory": "imagegen"
-    },
-    {
-      "name": "lywork-video-director",
-      "directory": "lywork-video-director"
     },
     {
       "name": "quill-image-prompt-director-pro",
