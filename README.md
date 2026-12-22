@@ -13,8 +13,9 @@ LYWork 随安装包提供、并可通过 GitHub Releases 持续更新的公共 S
 | `quill-image-prompt-director-pro` | 专业图片提示词生成与修改 |
 | `image-multi-angle-prompter` | 多角度机位图片提示词 |
 
-`0.6.7` 移除 `chinese-thinking`，保留以上 7 个公共 Skill。内部 `lywork-canvas-director`
-不进入公共包。保留本仓库已发布的指定帧抽取修复，并同步 LYWork 随包的其他最新内容。
+`0.6.9` 包含以上 6 个公共 Skill。`imagegen` 按当前会话可用的工具派发多图任务。
+支持 `spawn_agent` 的客户端逐张派发，只有旧版 `subagent` 的客户端继续使用团队模式。
+单张图片仍直接使用 `ly_image`。内部 `lywork-canvas-director` 不进入公共包。
 
 ## 安装约定
 
